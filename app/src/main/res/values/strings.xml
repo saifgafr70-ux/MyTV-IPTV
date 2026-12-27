@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyTV IPTV</string>
+    <string name="play_channels">▶  تشغيل القنوات</string>
+    <string name="settings">⚙  الإعدادات</string>
+    <string name="source_type">نوع الاشتراك</string>
+    <string name="type_m3u">رابط M3U</string>
+    <string name="type_xtream">Xtream Codes</string>
+    <string name="m3u_url">رابط M3U</string>
+    <string name="host">Host (مثال: http://server.com:8080)</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="bg_color">لون الخلفية</string>
+    <string name="city">مدينة الطقس (اتركها فارغة للتحديد التلقائي)</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="fill_required">أكمل بيانات الاشتراك</string>
+    <string name="weather_loading">جارٍ جلب الطقس…</string>
+    <string name="weather_error">الطقس غير متاح</string>
+    <string name="channels">القنوات</string>
+    <string name="search">بحث عن قناة</string>
+    <string name="loading_channels">جارٍ تحميل القنوات…</string>
+    <string name="no_channels">لم يتم العثور على قنوات</string>
+    <string name="load_error">تعذر تحميل القنوات: %1$s</string>
+    <string name="play_error">تعذر تشغيل القناة (%1$s)</string>
+    <string name="no_source">أدخل بيانات الاشتراك من الإعدادات أولاً</string>
+    <string-array name="bg_names">
+        <item>داكن كلاسيكي</item>
+        <item>أزرق ليلي</item>
+        <item>رمادي فحمي</item>
+        <item>أسود OLED</item>
+    </string-array>
+</resources>
